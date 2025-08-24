@@ -1,0 +1,16 @@
+@if (product()) {
+    <div class="product-detail">
+        <p>You selected: <strong>{{productTitle}}</strong></p>
+        <p>{{product()!.price | currency: 'EUR'}}</p>
+        <div class="pill-group">
+            @for (cat of product()!.categories | keyvalue; track cat.key) {
+                <p class="pill">{{cat.value | lowercase}}</p>
+            }
+        </div>
+        <div class="button-container">
+            <button (click)="addToCart()">Add to cart</button>
+            <button (click)="clearCart()">Clear the cart</button>
+            <input appNumeric/>
+        </div>
+    </div>
+}
