@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Favorites } from './favorites';
+import { KeyLoggerComponent } from './key-logger-component';
 
-describe('Favorites', () => {
-  let component: Favorites;
-  let fixture: ComponentFixture<Favorites>;
+describe('KeyLoggerComponent', () => {
+  let component: KeyLoggerComponent;
+  let fixture: ComponentFixture<KeyLoggerComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Favorites]
+      imports: [KeyLoggerComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(Favorites);
+    fixture = TestBed.createComponent(KeyLoggerComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

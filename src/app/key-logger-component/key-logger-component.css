@@ -1,0 +1,8 @@
+.input-section {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    > input {
+        margin-right: 10px;
+    }
+}

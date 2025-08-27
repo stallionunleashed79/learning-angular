@@ -2,22 +2,22 @@ import { AfterViewInit, Component, viewChild, OnInit } from '@angular/core';
 import { Product } from '../models/product';
 import { ProductDetail } from '../product-detail/product-detail';
 import { SortPipe } from '../sort-pipe';
-import { Products } from '../products';
+import { ProductsService } from '../products-service';
 import { CommonModule } from '@angular/common';
-import { Favorites } from '../favorites/favorites';
+import { FavoritesComponent } from '../favorites/favorites-component';
 import { ProductViewComponent } from "../product-view/product-view";
 
 @Component({
   selector: 'app-product-list',
-  imports: [ProductDetail, SortPipe, CommonModule, Favorites, ProductViewComponent],
+  imports: [ProductDetail, SortPipe, CommonModule, FavoritesComponent, ProductViewComponent],
   templateUrl: './product-list.html',
   styleUrl: './product-list.css',
-  providers: [Products]
+  providers: [ProductsService]
 })
 export class ProductList implements AfterViewInit {
   productDetail = viewChild(ProductDetail)
  
-  constructor(private productService: Products) {}
+  constructor(private productService: ProductsService) {}
     
   ngOnInit(): void {
     this.products = this.productService.getProducts();

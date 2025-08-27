@@ -2,7 +2,7 @@ import { ChangeDetectionStrategy, Component, input, OnChanges, output, SimpleCha
 import { Product } from '../models/product';
 import { CommonModule } from '@angular/common';
 import { Numeric } from "../numeric";
-import { Products } from '../products';
+import { ProductsService } from '../products-service';
 
 @Component({
   selector: 'app-product-detail',

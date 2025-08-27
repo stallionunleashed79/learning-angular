@@ -108,6 +108,11 @@
     margin-inline-start: 0.25rem;
   }
 
+  header {
+    display: flex;
+    justify-content: center;
+  }
+
   .social-links {
     display: flex;
     align-items: center;

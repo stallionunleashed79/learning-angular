@@ -1,12 +1,12 @@
 import { Injectable } from '@angular/core';
-import { Products } from './products';
+import { ProductsService } from './products-service';
 import { Product } from './models/product';
 
 @Injectable()
 export class ProductView {
   private product: Product | undefined
   
-  constructor(private productService: Products) {}
+  constructor(private productService: ProductsService) {}
 
   getProduct(id: number): Product | undefined {
     const products = this.productService.getProducts();

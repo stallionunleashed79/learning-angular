@@ -2,7 +2,7 @@ import { Injectable } from '@angular/core';
 import { Product } from './models/product';
 
 @Injectable()
-export class Products {
+export class ProductsService {
   
   constructor() {}
 

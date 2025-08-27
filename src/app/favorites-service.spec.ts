@@ -1,13 +1,13 @@
 import { TestBed } from '@angular/core/testing';
+import { FavoritesService } from './favorites-service';
 
-import { Products } from './products';
 
-describe('Products', () => {
-  let service: Products;
+describe('Favorites', () => {
+  let service: FavoritesService;
 
   beforeEach(() => {
     TestBed.configureTestingModule({});
-    service = TestBed.inject(Products);
+    service = TestBed.inject(FavoritesService);
   });
 
   it('should be created', () => {

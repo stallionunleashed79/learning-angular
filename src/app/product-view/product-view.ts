@@ -1,4 +1,4 @@
-import { Component, input, OnInit } from '@angular/core';
+import { Component, Host, input, OnInit } from '@angular/core';
 import { ProductView } from '../product-view';
 import { Product } from '../models/product';
 
@@ -11,7 +11,7 @@ import { Product } from '../models/product';
 })
 export class ProductViewComponent implements OnInit {
   
-  constructor(private productViewService: ProductView) {}
+  constructor(@Host() private productViewService: ProductView) {}
 
   ngOnInit(): void {
     this.product = this.productViewService.getProduct(this.id()!)

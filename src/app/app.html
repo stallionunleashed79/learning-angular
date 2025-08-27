@@ -10,6 +10,7 @@
 <style>
 </style>
 
+<header>{{title}}</header>
 <main class="main">
   <div class="content">
    <app-product-list></app-product-list>
@@ -24,5 +25,6 @@
 <!-- * * * * * * * * * * End of Placeholder  * * * * * * * * * * * * -->
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 
-<footer appCopyright></footer>
+<footer appCopyright> - v{{settings.version}} - {{settings.title}}</footer>
 <router-outlet />
+<app-key-logger-component></app-key-logger-component>
